@@ -1,0 +1,8 @@
+<div class="cu-form__grid">
+<p class="cu-field"><label for="cu-name">Full Name<span class="cu-req" aria-hidden="true">*</span></label>[text* crest_c_name id:cu-name maxlength:200 autocomplete:name placeholder "Your full name"]</p>
+<p class="cu-field"><label for="cu-email">Email<span class="cu-req" aria-hidden="true">*</span></label>[email* crest_c_email id:cu-email maxlength:100 autocomplete:email placeholder "you@example.com"]</p>
+<p class="cu-field"><label for="cu-phone">Phone (Optional)</label>[tel crest_c_phone id:cu-phone maxlength:30 autocomplete:tel placeholder "+254 7XX XXX XXX"]</p>
+<p class="cu-field cu-field--wide"><label for="cu-message">Message<span class="cu-req" aria-hidden="true">*</span></label>[textarea* crest_c_message id:cu-message 40x5 maxlength:3000 placeholder "Tell us about your project or your question"]</p>
+</div>
+<p class="cu-trap" aria-hidden="true"><label for="cu-website">Website</label><input id="cu-website" type="text" name="crest_website" tabindex="-1" autocomplete="off"></p>
+[submit class:cu-form__btn "Send Message"]

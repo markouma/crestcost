@@ -1,0 +1,32 @@
+<div class="ch-steps">
+<div class="ch-step ch-form__grid">
+<p class="ch-field"><label for="ch-name">Full Name<span class="ch-req" aria-hidden="true">*</span></label>[text* crest_name id:ch-name maxlength:200 autocomplete:name placeholder "Your full name"]</p>
+<p class="ch-field"><label for="ch-email">Email<span class="ch-req" aria-hidden="true">*</span></label>[email* crest_email id:ch-email maxlength:100 autocomplete:email placeholder "you@example.com"]</p>
+<p class="ch-field"><label for="ch-phone">Phone<span class="ch-req" aria-hidden="true">*</span></label>[tel* crest_phone id:ch-phone maxlength:30 autocomplete:tel placeholder "+254 7XX XXX XXX"]</p>
+<p class="ch-field"><label for="ch-build">What Do you Intend to Build?<span class="ch-req" aria-hidden="true">*</span></label>[text* crest_build id:ch-build maxlength:200 placeholder "e.g. a family home"]</p>
+</div>
+<div class="ch-step ch-form__grid">
+<p class="ch-field"><label for="ch-location">Where Do You Intend To Build it?<span class="ch-req" aria-hidden="true">*</span></label>[text* crest_location id:ch-location maxlength:200 autocomplete:address-level2 placeholder "e.g. Kiambu, Nairobi"]</p>
+<p class="ch-field"><label for="ch-funding">How is the Project Being Funded?<span class="ch-req" aria-hidden="true">*</span></label>[text* crest_funding id:ch-funding maxlength:200 placeholder "e.g. savings, bank loan"]</p>
+<p class="ch-field"><label for="ch-outcome">What's the Intended Outcome?<span class="ch-req" aria-hidden="true">*</span></label>[text* crest_outcome id:ch-outcome maxlength:200 placeholder "e.g. to live in, to rent out"]</p>
+<p class="ch-field"><label for="ch-audience">Who is the Target Audience?<span class="ch-req" aria-hidden="true">*</span></label>[text* crest_audience id:ch-audience maxlength:200 placeholder "e.g. my family, tenants"]</p>
+</div>
+<div class="ch-step ch-form__grid">
+<p class="ch-field"><label for="ch-contractor">Any Contractor Preference<span class="ch-req" aria-hidden="true">*</span></label>[text* crest_contractor id:ch-contractor maxlength:200 placeholder "e.g. none yet"]</p>
+<p class="ch-field"><label for="ch-message">Additional Information (Optional)</label>[textarea crest_message id:ch-message 40x1 maxlength:2000 placeholder "Anything else we should know"]</p>
+<p class="ch-field ch-field--wide"><label for="ch-files">Upload Project Files (Optional)</label>[file crest_files id:ch-files limit:10mb filetypes:pdf|dwg|dxf|jpg|jpeg|png|doc|docx|xls|xlsx|zip]<span class="ch-form__hint" id="ch-files-hint">PDF, DWG, DXF, images, Word, Excel or ZIP. Up to 5 files, 10 MB in total.</span></p>
+</div>
+</div>
+
+<div class="ch-progress">
+<p class="ch-progress__count" aria-live="polite"><span class="ch-sr">Step </span><span class="ch-progress__now">1</span>/3</p>
+<span class="ch-progress__bar" aria-hidden="true"><i></i></span>
+</div>
+
+<p class="ch-trap" aria-hidden="true"><label for="ch-website">Website</label><input id="ch-website" type="text" name="crest_website" tabindex="-1" autocomplete="off"></p>
+
+<div class="ch-nav">
+<button class="ch-back" type="button">Back</button>
+<button class="ch-form__btn ch-next" type="button">Next</button>
+[submit class:ch-form__btn class:ch-submit "Tell Me What My Project Will Cost"]
+</div>

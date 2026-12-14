@@ -1,0 +1,34 @@
+MAIL TAB of the "Send Us a Message" form
+
+To:                  info@crestcostconsultants.com
+From:                Crest Cost Consultants <wordpress@crestcostconsultants.com>
+Subject:             [crest_c_subject] - website message from [crest_c_name]
+Additional headers:  Reply-To: [crest_c_email]
+File attachments:    (none)
+
+Message body:        the theme lays the email out itself (crest_cf7_mail() in functions.php): a Deep band with the title and who sent it,
+                     then every answer on its own labelled row, the longer text in its own box, and the page it was sent from at the
+                     foot. Whatever is typed here is replaced, with or without "Use HTML content type" ticked. The plugin will not
+                     save an empty body, so paste the lines below as a stand-in:
+
+Name: [crest_c_name]
+Email: [crest_c_email]
+Phone: [crest_c_phone]
+Subject: [crest_c_subject]
+
+Message:
+[crest_c_message]
+
+Sent from: [_url]
+
+
+MESSAGES TAB (the two worth changing; the rest can stay as the plugin has them)
+
+Sender's message was sent successfully:
+Thank you. Your message has been sent, and we will be in touch shortly.
+
+There is a field that the sender must fill in:
+Please fill in your name, a valid email address, a subject and your message.
+
+Sender's message failed to send:
+Your message could not be sent. Please call us on +254 700 903141 or email info@crestcostconsultants.com.

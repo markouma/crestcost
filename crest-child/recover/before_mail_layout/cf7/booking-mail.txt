@@ -1,0 +1,33 @@
+MAIL TAB of the "Free Project Cost Review" form
+
+To:                  info@crestcostconsultants.com
+From:                Crest Cost Consultants <wordpress@crestcostconsultants.com>
+Subject:             Free Project Cost Review request from [crest_name]
+Additional headers:  Reply-To: [crest_email]
+File attachments:    [crest_files]
+
+Message body:
+
+Full Name: [crest_name]
+Email: [crest_email]
+Phone: [crest_phone]
+What Do you Intend to Build? [crest_build]
+Where Do You Intend To Build it? [crest_location]
+How is the Project Being Funded? [crest_funding]
+What's the Intended Outcome? [crest_outcome]
+Who is the Target Audience? [crest_audience]
+Any Contractor Preference: [crest_contractor]
+
+Additional Information:
+[crest_message]
+
+Sent from: [_url]
+
+
+MESSAGES TAB (the two worth changing; the rest can stay as the plugin has them)
+
+Sender's message was sent successfully:
+Thank you. We will be in touch shortly.
+
+Sender's message failed to send:
+Your request could not be sent. Please call us on +254 700 903141.

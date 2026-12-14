@@ -1,0 +1,15 @@
+# Browser caching for the site's files. The server (LiteSpeed) sends CSS and images with a one-week cache time but sends JavaScript with
+# none, so every visit fetches the scripts again. Add these lines to the END of the site's root .htaccess (public_html/.htaccess, after
+# the "# END WordPress" line), or turn on Browser Cache in the LiteSpeed Cache plugin, which does the same thing.
+
+<IfModule mod_expires.c>
+	ExpiresActive On
+	ExpiresByType text/javascript "access plus 1 month"
+	ExpiresByType application/javascript "access plus 1 month"
+	ExpiresByType text/css "access plus 1 month"
+	ExpiresByType image/webp "access plus 1 year"
+	ExpiresByType image/png "access plus 1 year"
+	ExpiresByType image/jpeg "access plus 1 year"
+	ExpiresByType image/svg+xml "access plus 1 year"
+	ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

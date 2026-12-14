@@ -1,0 +1,10 @@
+# the theme files are kept with LF line endings everywhere
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.woff2 binary
+*.pdf binary
+*.docx binary
+*.zip binary
